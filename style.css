@@ -82,8 +82,3 @@ img {border-radius: 50%; }
     animation-delay: calc(-4s*var(--i) ); position: relative;}
 
 @keyframes display-text { 25%,100% {display: none;}}
-
-.home-info h2 span::before { keyframes spin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }}
